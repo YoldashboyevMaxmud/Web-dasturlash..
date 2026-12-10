@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziyo Kutubxonasi — Kitoblar katalogi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="sayt-header">
+    <div class="konteyner header-ichki">
+      <a href="index.html" class="logo">Ziyo Kutubxonasi</a>
 
+      <button
+        type="button"
+        id="mobil-menyu-btn"
+        class="burger-btn"
+        aria-label="Menyuni ochish"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="asosiy-menyu" class="nav-menyu">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="kitoblar.html" class="faol-havola">Katalog</a>
+        <a href="aloqa.html">Aloqa</a>
+      </nav>
+
+      <div class="header-amallar">
+        <span class="sevimli-ko`rsatkich">
+          Sevimlilar: <strong id="sevimlilar-hisoblagich">0</strong>
+        </span>
+        <button type="button" id="tema-almashtir" class="btn btn-ikkinchi" aria-pressed="false">
+          Tungi rejim
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="konteyner asosiy-qism">
+    <section class="sahifa-sarlavha">
+      <h1>Kitoblar katalogi</h1>
+      <p>Katalog ma'lumotlari JavaScript massivi asosida dinamik yaratiladi.</p>
+    </section>
+
+    <section id="statistika-bloki" class="statistika-grid" aria-label="Katalog statistikasi"></section>
+
+    <section class="boshqaruv-panel" aria-label="Qidiruv, filtr va saralash">
+      <div class="filtr-guruh">
+        <label for="qidiruv-input">Qidiruv</label>
+        <input
+          type="search"
+          id="qidiruv-input"
+          placeholder="Kitob nomi, muallif yoki teg..."
+        >
+      </div>
+
+      <div class="filtr-guruh">
+        <label for="kategoriya-filtr">Kategoriya</label>
+        <select id="kategoriya-filtr">
+          <option value="barchasi">Barchasi</option>
+          <option value="klassika">Klassika</option>
+          <option value="dasturlash">Dasturlash</option>
+          <option value="adabiyot">Adabiyot</option>
+          <option value="fan">Fan</option>
+        </select>
+      </div>
+
+      <div class="filtr-guruh">
+        <label for="saralash-usul">Saralash</label>
+        <select id="saralash-usul">
+          <option value="standart">Standart tartib</option>
+          <option value="narx-osish">Narx: arzonidan qimmatiga</option>
+          <option value="narx-kamayish">Narx: qimmatidan arzoniga</option>
+          <option value="nom-az">Nomi: A–Z</option>
+          <option value="nom-za">Nomi: Z–A</option>
+        </select>
+      </div>
+
+      <div class="filtr-chekbox">
+        <input type="checkbox" id="faqat-mavjud">
+        <label for="faqat-mavjud">Faqat mavjud kitoblar</label>
+      </div>
+
+      <button type="button" id="filtr-tozalash" class="btn btn-ikkinchi">Tozalash</button>
+    </section>
+
+    <div class="natija-panel">
+      <p id="natija-soni">Ko'rsatilmoqda: 0 ta kitob</p>
+    </div>
+
+    <section id="katalog-konteyner" class="katalog-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="kitob-modal" class="modal-fon" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-sarlavha">
+    <div class="modal-oyna">
+      <button type="button" id="modal-yopish" class="modal-yopish" aria-label="Modalni yopish">&times;</button>
+      <div class="modal-mazmun">
+        <img id="modal-rasm" src="" alt="" class="modal-rasm">
+        <div class="modal-matn">
+          <span id="modal-kategoriya" class="karta-kategoriya"></span>
+          <h2 id="modal-sarlavha"></h2>
+          <p id="modal-muallif"></p>
+          <p id="modal-yil-sahifa"></p>
+          <p id="modal-narx" class="karta-narx"></p>
+          <p id="modal-holat"></p>
+          <p id="modal-tavsif"></p>
+          <div id="modal-teglar" class="teglar-quti"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="sayt-footer">
+    <div class="konteyner">
+      <p>Ziyo Kutubxonasi · Web dasturlash 4-amaliy ish</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/katalog.js"></script>
+</body>
+</html>
