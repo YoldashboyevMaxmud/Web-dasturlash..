@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziyo Kutubxonasi — Aloqa va buyurtma</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="sayt-header">
+    <div class="konteyner header-ichki">
+      <a href="index.html" class="logo">Ziyo Kutubxonasi</a>
 
+      <button
+        type="button"
+        id="mobil-menyu-btn"
+        class="burger-btn"
+        aria-label="Menyuni ochish"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="asosiy-menyu" class="nav-menyu">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="kitoblar.html">Katalog</a>
+        <a href="aloqa.html" class="faol-havola">Aloqa</a>
+      </nav>
+
+      <div class="header-amallar">
+        <a href="kitoblar.html" class="sevimli-ko`rsatkich">
+          Sevimlilar: <strong id="sevimlilar-hisoblagich">0</strong>
+        </a>
+        <button type="button" id="tema-almashtir" class="btn btn-ikkinchi" aria-pressed="false">
+          Tungi rejim
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="konteyner asosiy-qism">
+    <section class="sahifa-sarlavha">
+      <h1>Kutubxona bilan bog'lanish</h1>
+      <p>Kitob so'rovi, a'zolik yoki taklif yuborish uchun quyidagi formani to'ldiring.</p>
+    </section>
+
+    <form id="aloqa-forma" class="forma-karta" novalidate>
+      <div class="maydon-guruh">
+        <label for="ism">Ism-sharif</label>
+        <input type="text" id="ism" name="ism" placeholder="Masalan: Azizbek Karimov">
+        <small id="ism-xato" class="xato-matn" aria-live="polite"></small>
+      </div>
+
+      <div class="maydon-guruh">
+        <label for="email">Elektron pochta</label>
+        <input type="email" id="email" name="email" placeholder="ism@example.com">
+        <small id="email-xato" class="xato-matn" aria-live="polite"></small>
+      </div>
+
+      <div class="maydon-guruh">
+        <label for="telefon">Telefon raqami</label>
+        <input type="tel" id="telefon" name="telefon" placeholder="+998901234567">
+        <small id="telefon-xato" class="xato-matn" aria-live="polite"></small>
+      </div>
+
+      <div class="maydon-guruh">
+        <label for="xabar">Xabar yoki kitob nomi</label>
+        <textarea id="xabar" name="xabar" rows="4" placeholder="Kamida 10 ta belgidan iborat xabar yozing..."></textarea>
+        <small id="xabar-xato" class="xato-matn" aria-live="polite"></small>
+      </div>
+
+      <button type="submit" class="btn btn-asosiy">Yuborish</button>
+      <p id="forma-muvaffaqiyat" class="muvaffaqiyat-matn" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="sayt-footer">
+    <div class="konteyner">
+      <p>Ziyo Kutubxonasi · Web dasturlash 4-amaliy ish</p>
+    </div>
+  </footer>
+
+  <script src="js/ui.js"></script>
+</body>
+</html>
