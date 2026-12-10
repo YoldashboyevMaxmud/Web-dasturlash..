@@ -1,1 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ziyo Kutubxonasi — Bosh sahifa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="sayt-header">
+    <div class="konteyner header-ichki">
+      <a href="index.html" class="logo">Ziyo Kutubxonasi</a>
 
+      <button
+        type="button"
+        id="mobil-menyu-btn"
+        class="burger-btn"
+        aria-label="Menyuni ochish"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="asosiy-menyu" class="nav-menyu">
+        <a href="index.html" class="faol-havola">Bosh sahifa</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="aloqa.html">Aloqa</a>
+      </nav>
+
+      <div class="header-amallar">
+        <a href="katalog.html" class="sevimli-ko`rsatkich">
+          Sevimlilar: <strong id="sevimlilar-hisoblagich">0</strong>
+        </a>
+        <button type="button" id="tema-almashtir" class="btn btn-ikkinchi" aria-pressed="false">
+          Tungi rejim
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="konteyner asosiy-qism">
+    <section class="hero-blok">
+      <h1>Elektron va bosma kitoblar katalogi</h1>
+      <p>
+        Badiiy klassika, dasturlash, aniq fanlar va jahon adabiyoti namunalarini qulay
+        filtrlar orqali toping, batafsil tanishing va o'qish ro'yxatingizga saqlang.
+      </p>
+      <div class="hero-tugmalar">
+        <a href="katalog.html" class="btn btn-asosiy">Katalogga o'tish</a>
+        <a href="aloqa.html" class="btn btn-ikkinchi">Kitob buyurtma qilish</a>
+      </div>
+    </section>
+
+    <section class="imkoniyatlar-grid">
+      <article class="afzallik-karta">
+        <h2>Tezkor qidiruv va filtr</h2>
+        <p>Kitob nomi, muallifi yoki tegi bo'yicha bir zumda qidiring, kategoriya va mavjudlik bo'yicha saralang.</p>
+      </article>
+      <article class="afzallik-karta">
+        <h2>Statistik tahlil</h2>
+        <p>Katalogdagi kitoblar soni, o'rtacha narx va eng qimmat nashr haqidagi ma'lumotlar avtomatik hisoblanadi.</p>
+      </article>
+      <article class="afzallik-karta">
+        <h2>Shaxsiy ro'yxat</h2>
+        <p>Yoqqan kitoblarni saqlang va tungi rejim sozlamalarini brauzer xotirasida (localStorage) saqlang.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="sayt-footer">
+    <div class="konteyner">
+      <p>Ziyo Kutubxonasi · Web dasturlash 4-amaliy ish</p>
+    </div>
+  </footer>
+
+  <script src="js/ui.js"></script>
+</body>
+</html>
